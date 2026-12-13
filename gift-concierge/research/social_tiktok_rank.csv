@@ -1,0 +1,33 @@
+﻿keyword_id,search_term,platform,comparison_group,sample_n,creator_n,median_views_or_plays,median_likes_per_100_views,views_percentile,like_rate_percentile,sample_popularity_score,sample_rank,direction,window_start,window_end,region,quality_status,ranking_enabled,evidence_ids,missing_reason,updated_at
+gaming_mouse,gaming mouse,TikTok,gaming_accessories_public_sample,3,2,341,0.420168,0.0,0.0,0.0,4,unknown,2026-11-29,2026-12-03,unknown,exploratory_secondary_sample,false,S010|S017|S018,,2026-12-08
+gaming_headset,gaming headset,TikTok,gaming_accessories_public_sample,3,2,663,0.452489,33.3333,66.6667,50.0,3,unknown,2026-11-25,2026-11-30,unknown,exploratory_secondary_sample,false,S011|S016|S020,,2026-12-08
+gaming_controller,gaming controller,TikTok,gaming_accessories_public_sample,3,1,6400,0.451683,100.0,33.3333,66.6667,2,unknown,2026-11-26,2026-11-28,unknown,exploratory_secondary_sample,false,S012|S014|S015,,2026-12-08
+gaming_keyboard,gaming keyboard,TikTok,gaming_accessories_public_sample,3,2,1300,0.538462,66.6667,100.0,83.3333,1,unknown,2026-11-27,2026-11-30,unknown,exploratory_secondary_sample,false,S009|S013|S019,,2026-12-08
+gold_necklace,gold necklace,TikTok,,0,0,,,,,,,unknown,,,unknown,not_measured,false,,No comparable two-metric public sample collected; no inference from adjacent categories.,2026-12-08
+birthstone_necklace,birthstone necklace,TikTok,,0,0,,,,,,,unknown,,,unknown,not_measured,false,,No comparable two-metric public sample collected; no inference from adjacent categories.,2026-12-08
+tennis_bracelet,tennis bracelet,TikTok,,0,0,,,,,,,unknown,,,unknown,not_measured,false,,No comparable two-metric public sample collected; no inference from adjacent categories.,2026-12-08
+personalized_jewelry,personalized jewelry,TikTok,,0,0,,,,,,,unknown,,,unknown,not_measured,false,,No comparable two-metric public sample collected; no inference from adjacent categories.,2026-12-08
+cologne_gift_set,cologne gift set,TikTok,,0,0,,,,,,,unknown,,,unknown,not_measured,false,,No comparable two-metric public sample collected; no inference from adjacent categories.,2026-12-08
+perfume_gift_set,perfume gift set,TikTok,,0,0,,,,,,,unknown,,,unknown,not_measured,false,,No comparable two-metric public sample collected; no inference from adjacent categories.,2026-12-08
+fragrance_sampler,fragrance sampler,TikTok,,0,0,,,,,,,unknown,,,unknown,not_measured,false,,No comparable two-metric public sample collected; no inference from adjacent categories.,2026-12-08
+body_mist,body mist,TikTok,,0,0,,,,,,,unknown,,,unknown,not_measured,false,,No comparable two-metric public sample collected; no inference from adjacent categories.,2026-12-08
+unicorn_toys,unicorn toys,TikTok,,0,0,,,,,,,unknown,,,unknown,not_measured,false,,No comparable two-metric public sample collected; no inference from adjacent categories.,2026-12-08
+unicorn_craft_kit,unicorn craft kit,TikTok,,0,0,,,,,,,unknown,,,unknown,not_measured,false,,No comparable two-metric public sample collected; no inference from adjacent categories.,2026-12-08
+unicorn_plush,unicorn plush,TikTok,,0,0,,,,,,,unknown,,,unknown,not_measured,false,,No comparable two-metric public sample collected; no inference from adjacent categories.,2026-12-08
+rainbow_toys,rainbow toys,TikTok,,0,0,,,,,,,unknown,,,unknown,not_measured,false,,No comparable two-metric public sample collected; no inference from adjacent categories.,2026-12-08
+pokemon_cards,Pokemon cards,TikTok,,0,0,,,,,,,unknown,,,unknown,not_measured,false,,No comparable two-metric public sample collected; no inference from adjacent categories.,2026-12-08
+needoh,NeeDoh,TikTok,,0,0,,,,,,,unknown,,,unknown,not_measured,false,,No comparable two-metric public sample collected; no inference from adjacent categories.,2026-12-08
+blind_box,blind box,TikTok,,0,0,,,,,,,unknown,,,unknown,not_measured,false,,No comparable two-metric public sample collected; no inference from adjacent categories.,2026-12-08
+funko_pop,Funko Pop,TikTok,,0,0,,,,,,,unknown,,,unknown,not_measured,false,,No comparable two-metric public sample collected; no inference from adjacent categories.,2026-12-08
+crochet_kit,crochet kit,TikTok,,0,0,,,,,,,unknown,,,unknown,not_measured,false,,No comparable two-metric public sample collected; no inference from adjacent categories.,2026-12-08
+lego_botanicals,LEGO Botanicals,TikTok,,0,0,,,,,,,unknown,,,unknown,not_measured,false,,No comparable two-metric public sample collected; no inference from adjacent categories.,2026-12-08
+scrapbook_kit,scrapbook kit,TikTok,,0,0,,,,,,,unknown,,,unknown,not_measured,false,,No comparable two-metric public sample collected; no inference from adjacent categories.,2026-12-08
+paint_by_numbers,paint by numbers,TikTok,,0,0,,,,,,,unknown,,,unknown,not_measured,false,,No comparable two-metric public sample collected; no inference from adjacent categories.,2026-12-08
+utility_jacket,utility jacket,TikTok,,0,0,,,,,,,unknown,,,unknown,not_measured,false,,No comparable two-metric public sample collected; no inference from adjacent categories.,2026-12-08
+retro_sneakers,retro sneakers,TikTok,,0,0,,,,,,,unknown,,,unknown,not_measured,false,,No comparable two-metric public sample collected; no inference from adjacent categories.,2026-12-08
+crossbody_bag,crossbody bag,TikTok,,0,0,,,,,,,unknown,,,unknown,not_measured,false,,No comparable two-metric public sample collected; no inference from adjacent categories.,2026-12-08
+bag_charm,bag charm,TikTok,,0,0,,,,,,,unknown,,,unknown,not_measured,false,,No comparable two-metric public sample collected; no inference from adjacent categories.,2026-12-08
+digital_photo_frame,digital photo frame,TikTok,,0,0,,,,,,,unknown,,,unknown,not_measured,false,,No comparable two-metric public sample collected; no inference from adjacent categories.,2026-12-08
+coffee_gift_set,coffee gift set,TikTok,,0,0,,,,,,,unknown,,,unknown,not_measured,false,,No comparable two-metric public sample collected; no inference from adjacent categories.,2026-12-08
+cozy_blanket,cozy blanket,TikTok,,0,0,,,,,,,unknown,,,unknown,not_measured,false,,No comparable two-metric public sample collected; no inference from adjacent categories.,2026-12-08
+insulated_tumbler,insulated tumbler,TikTok,,0,0,,,,,,,unknown,,,unknown,not_measured,false,,No comparable two-metric public sample collected; no inference from adjacent categories.,2026-12-08

@@ -1,0 +1,5 @@
+story_id,questionnaire_category,matching_scope,source_keyword_ids,measured_keyword_n,rising_keyword_n,stable_keyword_n,missing_keyword_n,query_proxy_direction,evidence_scope,observation_window,source_file
+maya,Gaming,Gaming accessories,gaming_mouse|gaming_headset|gaming_controller|gaming_keyboard,4,3,1,0,mostly_rising,multi_query_proxy,2026-11-01..2026-11-22,demo_trends.csv
+michael,Toys & imaginative play,Unicorn or rainbow toys,unicorn_toys|unicorn_plush|rainbow_toys,3,2,1,0,mostly_rising,multi_query_proxy,2026-11-01..2026-11-22,demo_trends.csv
+michael,Arts & crafts,Craft kits,unicorn_craft_kit|crochet_kit|scrapbook_kit,2,1,1,1,mixed_or_stable,multi_query_proxy,2026-11-01..2026-11-22,demo_trends.csv
+david,Jewelry,Gold-toned necklaces,gold_necklace,1,1,0,0,single_query_rising,single_query_theme_proxy,2026-11-01..2026-11-22,demo_trends.csv

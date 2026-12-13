@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en" data-theme="everyday">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Walmart Gift Concierge</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <!-- The occasion's tint and artwork, on two layers so a new theme can spread over the old one (app.js, applyTheme). -->
+  <div class="theme-layer" id="theme-a" aria-hidden="true"><div class="theme-art"></div></div>
+  <div class="theme-layer" id="theme-b" aria-hidden="true" hidden><div class="theme-art"></div></div>
+  <header class="site-header">
+    <a class="brand" href="#/" aria-label="Walmart home">
+      <svg class="spark" viewBox="0 0 48 48" aria-hidden="true"><use href="#spark-shape"/></svg>
+      <span class="brand-name">Walmart</span>
+    </a>
+    <a class="brand-sub" href="#/gifts">Gift Concierge</a>
+    <nav id="nav" aria-label="Account"></nav>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    Student prototype, not an official Walmart product. Prices and availability come from Walmart.com when you search; confirm them and the delivery date at checkout. Artwork generated with AI.
+  </footer>
+
+  <dialog id="sheet" class="sheet" aria-label="Gift brief form"></dialog>
+  <dialog id="drawer" class="sheet" aria-label="Details"></dialog>
+  <dialog id="day-panel" class="cal-panel" aria-label="Date"></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <p id="mic-status" class="sr" aria-live="polite"></p>
+
+  <!-- The chat's gift box, at the bottom right once there are picks (step 18): open before a gift is chosen, closed with a
+       count after. Chosen gifts fly into it (web/motion.js, packIntoBox). Under the cover. -->
+  <div class="gift-box-wrap" id="gift-box-wrap" hidden>
+    <p class="gift-box-words" id="gift-box-words" role="status" hidden></p>
+    <button type="button" class="gift-box" id="gift-box" data-action="gift-box" data-state="open" aria-label="Gift box, empty" aria-expanded="false" aria-controls="gift-box-list">
+      <img class="gift-box-art" src="/assets/giftbox/box-open.png" alt="" draggable="false"><span class="gift-box-count" hidden></span>
+    </button>
+  </div>
+  <!-- What is in the box (step 21): opens to the box's left when it is pressed, bottom edges level, 12 px apart. -->
+  <div class="gift-box-list" id="gift-box-list" role="dialog" aria-modal="true" aria-label="Gifts in the box" tabindex="-1" hidden></div>
+
+  <!-- The gift wrap that opens onto the concierge and closes over a finished story (web/motion.js). -->
+  <div id="cover" class="cover" aria-hidden="true" hidden>
+    <div class="cover-door left"></div><div class="cover-door right"></div>
+    <div class="cover-ribbon v"></div><div class="cover-ribbon h"></div>
+    <div class="cover-badge"><svg viewBox="0 0 48 48"><use href="#spark-shape"/></svg></div>
+    <p class="cover-label"></p>
+  </div>
+  <div id="wrap-end" class="wrap-end" role="dialog" aria-modal="true" aria-labelledby="wrap-end-title" hidden></div>
+
+  <!-- The spark: six rounded rays. Defined once and reused on the header and both card types. -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <g id="spark-shape" fill="currentColor">
+        <rect x="21" y="2" width="6" height="15" rx="3"/>
+        <rect x="21" y="2" width="6" height="15" rx="3" transform="rotate(60 24 24)"/>
+        <rect x="21" y="2" width="6" height="15" rx="3" transform="rotate(120 24 24)"/>
+        <rect x="21" y="2" width="6" height="15" rx="3" transform="rotate(180 24 24)"/>
+        <rect x="21" y="2" width="6" height="15" rx="3" transform="rotate(240 24 24)"/>
+        <rect x="21" y="2" width="6" height="15" rx="3" transform="rotate(300 24 24)"/>
+      </g>
+    </defs>
+  </svg>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+node_modules/
+.env
+.env.*
+!.env.example
+# Local data only: account database, Walmart API snapshot and cache, the synced team data, the upload-ready copy and the
+# recorded story runs. Rebuilt with `npm run data`; Walmart API rows are not to be redistributed.
+data/
+
+# The staged copy for Cloud Run (npm run stage).
+.deploy/
+
+# Originals waiting to be added by scripts/add_art.py (the web copies in web/assets/ are what the app uses).
+art-inbox/
+
+# The static showcase (npm run static) and the recorder's working folder (npm run static:record).
+.static/
+.static-rec/

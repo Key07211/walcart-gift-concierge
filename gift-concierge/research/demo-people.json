@@ -1,0 +1,30 @@
+{
+  "_source": "Our own file. The demo recipients every new account starts with. Alex is the preference card a shopper actually saved in this prototype (Maya's partner). Gift history holds item ids only: the name, price and picture come from data/snapshot.sqlite when it is built; 'label' is our own short name, shown when the snapshot does not have the item. 'brief' is what a new chat for this person already knows, so the chat only asks the occasion, budget and date. 'searchBudget' is the price limit scripts/build-demo-data.mjs searches within for this person.",
+  "people": [
+    {
+      "id": "alex",
+      "name": "Alex",
+      "relationship": "Partner",
+      "age": 22,
+      "gender": "Male",
+      "cardStyle": "movie-robot",
+      "searchBudget": 50,
+      "entries": [
+        { "section": "likes", "value": "Streetwear", "source": "shopper_said" },
+        { "section": "likes", "value": "Watches, analog style", "source": "shopper_said" },
+        { "section": "dislikes", "value": "Headsets", "source": "shopper_said" },
+        { "section": "owns", "value": "Digital watch", "source": "shopper_said" },
+        { "section": "owns", "value": "Headsets (many)", "source": "shopper_said" },
+        { "section": "dates", "value": "Birthday on December 18", "source": "shopper_said" }
+      ],
+      "gifts": [
+        { "itemId": "19975213135", "label": "Analog watch", "occasion": "Birthday", "chosenOn": "2026-12-06" }
+      ],
+      "brief": {
+        "interests": ["Fashion & accessories/Streetwear", "Fashion & accessories/Watches"],
+        "gift_type": "Either",
+        "delivery_zip": "94704"
+      }
+    }
+  ]
+}

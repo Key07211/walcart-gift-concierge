@@ -1,0 +1,39 @@
+keyword_id,batch_id,main_interest,specific_interest,mapping_status,mapping_notes
+gaming_mouse,gaming,Gaming,PC gaming,mapped,PC gaming hardware
+gaming_mouse,gaming,Gaming,Accessories,mapped,Gaming accessory
+gaming_headset,gaming,Gaming,Accessories,mapped,Gaming accessory
+gaming_headset,gaming,Technology,Audio,mapped,Audio device
+gaming_controller,gaming,Gaming,Console gaming,mapped,Console input device; verify platform compatibility
+gaming_controller,gaming,Gaming,Accessories,mapped,Gaming accessory
+gaming_keyboard,gaming,Gaming,PC gaming,mapped,PC gaming hardware
+gaming_keyboard,gaming,Gaming,Accessories,mapped,Gaming accessory
+gold_necklace,jewelry,Jewelry,Necklaces,mapped,Material and finish must be verified per product
+birthstone_necklace,jewelry,Jewelry,Necklaces,mapped,Birthstone detail is a product attribute
+tennis_bracelet,jewelry,Jewelry,Bracelets,mapped,Style is a product attribute
+personalized_jewelry,jewelry,Jewelry,,parent_only,No particular jewelry type specified
+cologne_gift_set,fragrance,Beauty & self-care,Fragrances,mapped,Search term does not establish recipient gender
+perfume_gift_set,fragrance,Beauty & self-care,Fragrances,mapped,Search term does not establish recipient gender
+fragrance_sampler,fragrance,Beauty & self-care,Fragrances,mapped,Sampler format is a product attribute
+body_mist,fragrance,Beauty & self-care,Fragrances,mapped,Fragrance format
+unicorn_toys,children,Toys & imaginative play,,parent_only,Unicorn theme does not identify an exact child interest
+unicorn_craft_kit,children,Arts & crafts,DIY,mapped,Use only for actual craft kits
+unicorn_plush,children,Toys & imaginative play,Plushies,mapped,Unicorn theme is a product attribute
+rainbow_toys,children,Toys & imaginative play,,parent_only,Rainbow theme does not identify an exact child interest
+pokemon_cards,collectibles,Collectibles,Trading cards,mapped,Collection format
+pokemon_cards,collectibles,Games & puzzles,Card games,mapped,Only where the catalog item is a playable card game
+needoh,collectibles,Toys & imaginative play,,parent_only,Sensory toy has no exact child label
+blind_box,collectibles,Collectibles,,parent_only,Contents vary; inspect actual item before product mapping
+funko_pop,collectibles,Collectibles,Figurines,mapped,Collectible figure
+crochet_kit,creative_hobbies,Arts & crafts,,parent_only,Crochet is not the questionnaire child label Sewing
+lego_botanicals,creative_hobbies,Toys & imaginative play,,parent_only,Building sets have no exact child label
+scrapbook_kit,creative_hobbies,Arts & crafts,DIY,mapped,Scrapbooking kit
+paint_by_numbers,creative_hobbies,Arts & crafts,Painting,mapped,Painting activity
+utility_jacket,fashion,Fashion & accessories,,parent_only,Jacket style alone does not establish Streetwear
+retro_sneakers,fashion,Fashion & accessories,Shoes,mapped,Shoe style
+crossbody_bag,fashion,Fashion & accessories,Bags,mapped,Bag type
+bag_charm,fashion,Fashion & accessories,,parent_only,Bag accessory is not itself a bag
+digital_photo_frame,lifestyle,Technology,Photography,mapped,Photo display technology
+digital_photo_frame,lifestyle,Home & decor,Room decor,mapped,Only where used as room decor
+coffee_gift_set,lifestyle,Food & drinks,Coffee,mapped,Coffee contents must be verified
+cozy_blanket,lifestyle,Home & decor,,parent_only,Blanket use may be bedding or throw
+insulated_tumbler,lifestyle,,,review,No exact questionnaire interest captures drinkware; Bowen to choose treatment

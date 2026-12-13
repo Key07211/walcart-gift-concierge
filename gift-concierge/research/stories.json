@@ -1,0 +1,38 @@
+{
+  "_source": "Shopper, shopping day and answers are copied from the team's walmart-gift-concierge/dist/stories.mjs (branch feat/gift-concierge-integration). The 'says' line is that same brief put into the shopper's own words for the chat. Two answers are local additions that are not in the team's stories.mjs: Maya's exclusions ('no headsets, he has too many', so the example shows something to avoid while the team's trend data has gaming headsets rising) and David's mom's age (58, so the team's gift guide for ages 40 to 59 applies). The 'demo' block of each story is also ours (not in the team's stories.mjs): the recipient's name, whether the story chooses the top bundle or the top single gift, the design of the recipient's preference card (card_style), what the story says the recipient already has (owns), the card picture, the From line and a made-up address on the reserved example.com domain, used to play the story to the end. The name is a private field: it is shown on the page and the card and never sent to the model.",
+  "stories": [
+    {
+      "id": "maya",
+      "shopper": "Maya",
+      "label": "Birthday for her partner",
+      "day": "2026-12-05",
+      "says": "My boyfriend's birthday is on December 10 and I have $50 to spend. He's 22, loves gaming and streetwear, and he's into watches and fragrances too. He has too many headsets, so no headsets please. One gift or a small bundle would both work.",
+      "answers": {
+        "relationship": "Partner", "age": 22, "gender": "Male", "occasion": "Birthday", "interests": ["Gaming/Accessories", "Fashion & accessories/Streetwear", "Fashion & accessories/Watches", "Beauty & self-care/Fragrances"], "preferences": "Loves gaming and streetwear.", "exclusions": "no headsets, he has too many", "budget": 50, "gift_type": "Either", "delivery_zip": "94704", "delivery_deadline": "2026-12-10"
+      },
+      "demo": { "recipient_name": "Jordan", "choose": "single", "card_style": "movie-space", "owns": ["Headsets (he has too many)"], "card": { "picture": "birthday-warm", "from": "Love, Maya", "to": "jordan.ellis@example.com" } }
+    },
+    {
+      "id": "michael",
+      "shopper": "Michael",
+      "label": "Christmas for his niece",
+      "day": "2026-12-15",
+      "says": "I'm shopping for my niece for Christmas. She's 8 and loves unicorn art, rainbows and imaginative play. I'd like a bundle of five things, up to $200 in all, and I need it by December 24.",
+      "answers": {
+        "relationship": "Niece/nephew", "age": 8, "gender": "Female", "occasion": "Christmas", "interests": ["Arts & crafts", "Toys & imaginative play"], "preferences": "Loves unicorn art, rainbows and imaginative play.", "budget": 200, "gift_type": "Curated bundle", "bundle_size": 5, "delivery_zip": "94704", "delivery_deadline": "2026-12-24"
+      },
+      "demo": { "recipient_name": "Lily", "choose": "bundle", "card_style": "cute-bear", "card": { "picture": "christmas-warm", "from": "Love, Uncle Michael", "to": "lily.and.family@example.com" } }
+    },
+    {
+      "id": "david",
+      "shopper": "David",
+      "label": "Mother's Day for Mom",
+      "day": "2027-05-02",
+      "says": "Mother's Day is next Sunday and I want one really nice gift for my mom, up to $150. She's 58 and loves at-home spa days and bath gift sets. I need it by May 8.",
+      "answers": {
+        "relationship": "Parent", "recipient_name": "Mom", "age": 58, "gender": "Female", "occasion": "Mother's Day", "interests": ["Beauty & self-care/Skincare"], "preferences": "Loves at-home spa days and bath gift sets.", "budget": 150, "gift_type": "Individual gift", "delivery_zip": "94704", "delivery_deadline": "2027-05-08"
+      },
+      "demo": { "recipient_name": "Mom", "choose": "single", "card_style": "metal", "card": { "picture": "general-art-sunflowers", "from": "Love from your son, David", "to": "mom.carter@example.com" } }
+    }
+  ]
+}

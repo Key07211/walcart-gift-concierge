@@ -1,0 +1,701 @@
+{
+  "_note": "The gifts the three demo stories show (step 33). Item ids and our own words only: no Walmart data. Build the playable data with: node scripts/build-story-data.mjs --picks",
+  "stories": {
+    "maya": {
+      "top": {
+        "id": "973133875",
+        "interest": "Gaming/Accessories",
+        "reason": "He loves gaming, and a full-size Razer keyboard with RGB lighting and a wrist rest is a real upgrade for his desk with no headset involved. It is sold by Walmart and stays inside your $50."
+      },
+      "alternatives": [
+        {
+          "id": "5533908832",
+          "interest": "Fashion & accessories/Streetwear",
+          "reason": "For the streetwear side: a Reebok fleece hoodie he can wear every day. Sold by Walmart, with thousands of reviews."
+        },
+        {
+          "id": "677030347",
+          "interest": "Fashion & accessories/Watches",
+          "reason": "He is into watches, and this Casio with a stainless steel band goes with streetwear and with a shirt. Sold by Walmart."
+        },
+        {
+          "id": "15148930",
+          "interest": "Beauty & self-care/Fragrances",
+          "reason": "A fresh everyday cologne for someone who likes fragrance, and one of the best reviewed at this price. It leaves most of your $50 for something to go with it."
+        },
+        {
+          "id": "228560043",
+          "interest": "Gaming/Accessories",
+          "reason": "A wired controller for Xbox or PC, for the games that play better off the keyboard. Sold by Walmart, and a gaming gift that is not another headset."
+        }
+      ],
+      "bundles": [
+        {
+          "title": "Streetwear, watch and scent",
+          "ids": [
+            "18023012808",
+            "782679333",
+            "17177150"
+          ],
+          "reason": "An oversized hoodie, a gold-tone watch and a men's eau de toilette: his streetwear, watches and fragrance in one gift, together inside your $50."
+        },
+        {
+          "title": "Desk setup glow-up",
+          "ids": [
+            "991934229",
+            "13780000467",
+            "14408107438"
+          ],
+          "reason": "A Razer gaming mouse, a light-up desk pad and a neon rope light for his gaming corner. All three are sold by Walmart."
+        },
+        {
+          "title": "Fresh fit",
+          "ids": [
+            "17696469116",
+            "18781859138",
+            "20193457721"
+          ],
+          "reason": "High-top sneakers, a heavyweight boxy tee and a knit beanie: a full streetwear outfit that stays under your budget."
+        },
+        {
+          "title": "Time and scent",
+          "ids": [
+            "192657325",
+            "2073660234"
+          ],
+          "reason": "The classic Casio digital watch with a three-piece cologne set, for the two things he is getting into."
+        },
+        {
+          "title": "Off-duty comfort",
+          "ids": [
+            "13877714382",
+            "54268087",
+            "869270816"
+          ],
+          "reason": "Fleece joggers, a leather wallet and cushioned socks: everyday pieces that match the way he dresses."
+        }
+      ],
+      "reserve": {
+        "singles": [
+          "17789205733",
+          "996783321",
+          "486130680",
+          "614160222",
+          "9886318",
+          "18594964880",
+          "2329777370",
+          "20082421610"
+        ],
+        "bundles": [
+          {
+            "title": "Hoodie weather",
+            "ids": [
+              "19667572592",
+              "47934224",
+              "20145153045"
+            ]
+          },
+          {
+            "title": "Game night lights",
+            "ids": [
+              "280983522",
+              "5170388715"
+            ]
+          },
+          {
+            "title": "Sneakers and a tee",
+            "ids": [
+              "2444437442",
+              "18920756899",
+              "244134138"
+            ]
+          },
+          {
+            "title": "Watch and wallet",
+            "ids": [
+              "364376058",
+              "964335719"
+            ]
+          }
+        ]
+      },
+      "trending": [
+        {
+          "id": "973133875",
+          "keyword": "gaming keyboard"
+        },
+        {
+          "id": "228560043",
+          "keyword": "gaming controller"
+        },
+        {
+          "id": "991934229",
+          "keyword": "gaming mouse"
+        }
+      ],
+      "searches": [
+        "gaming keyboard",
+        "gaming controller",
+        "mens streetwear hoodie",
+        "mens watch",
+        "mens cologne"
+      ],
+      "greeting": "Happy birthday, {name}! Here's to late-night games, big wins and a setup that keeps up with you. I hope this year is your best one yet, and I can't wait for all the adventures we still have ahead.",
+      "open": null,
+      "follow_up": {
+        "question": "Does he already have a signature fragrance, and which scent style does he like?",
+        "options": [
+          "Fresh and citrus",
+          "Woodsy or spicy",
+          "Sweet or vanilla",
+          "Not sure yet"
+        ]
+      },
+      "sources": [
+        {
+          "query": "gaming mouse",
+          "min": 18,
+          "max": 50
+        },
+        {
+          "query": "gaming mouse pad",
+          "min": 8,
+          "max": 30
+        },
+        {
+          "query": "led light strip gaming",
+          "min": 8,
+          "max": 30
+        },
+        {
+          "query": "mens hoodie",
+          "min": 15,
+          "max": 50
+        },
+        {
+          "query": "mens graphic tee streetwear",
+          "min": 8,
+          "max": 25
+        },
+        {
+          "query": "mens beanie",
+          "min": 6,
+          "max": 20
+        },
+        {
+          "query": "mens sneakers",
+          "min": 20,
+          "max": 50
+        },
+        {
+          "query": "mens watch",
+          "min": 12,
+          "max": 50
+        },
+        {
+          "query": "mens cologne",
+          "min": 8,
+          "max": 50
+        },
+        {
+          "query": "mens cologne gift set",
+          "min": 10,
+          "max": 50
+        },
+        {
+          "query": "mens body spray",
+          "min": 5,
+          "max": 15
+        },
+        {
+          "query": "mens wallet",
+          "min": 8,
+          "max": 25
+        },
+        {
+          "query": "mens joggers fleece",
+          "min": 12,
+          "max": 35
+        },
+        {
+          "query": "mens socks pack",
+          "min": 8,
+          "max": 20
+        }
+      ]
+    },
+    "michael": {
+      "top": {
+        "id": "19299550518",
+        "interest": "Toys & imaginative play",
+        "reason": "She loves unicorns and imaginative play, and this Unicorn Academy set is both: a Wildstar styling head that opens into a playset with two mini figures. Sold by Walmart."
+      },
+      "alternatives": [
+        {
+          "id": "17074500810",
+          "interest": "Toys & imaginative play",
+          "reason": "A bigger build for imaginative play: a LEGO Friends stable and riding academy, marked for ages 7 and up, so right for an 8-year-old. Sold by Walmart."
+        },
+        {
+          "id": "17163715520",
+          "interest": "Arts & crafts",
+          "reason": "Rainbows and making things in one box: a Rainbow High doll that comes with a tool to decorate her outfits with gems. Sold by Walmart."
+        },
+        {
+          "id": "5265004991",
+          "interest": "Arts & crafts",
+          "reason": "A braiding and beading station for the hands-on side of arts and crafts, with bracelets to give to friends. Sold by Walmart."
+        },
+        {
+          "id": "18717005693",
+          "interest": "Arts & crafts",
+          "reason": "For her art: 20 paint-by-number pictures with the paints included, easy to start on Christmas morning. Sold by Walmart."
+        }
+      ],
+      "bundles": [
+        {
+          "title": "Unicorn play and art day",
+          "ids": [
+            "19260473524",
+            "18110518290",
+            "21161608300",
+            "284028483",
+            "5369411822"
+          ],
+          "reason": "Five things for a unicorn fan who loves to make and pretend: a Unicorn Academy doll set, a Wildstar plush, a three-story wooden dollhouse for them to live in, a light-up tracing pad and a unicorn gem painting kit. Together inside your $200."
+        },
+        {
+          "title": "Rainbow maker's kit",
+          "ids": [
+            "2430528111",
+            "20753560",
+            "13877301420",
+            "17079857470",
+            "19597258803"
+          ],
+          "reason": "All arts and crafts: rainbow band bracelets, a first crochet kit, Spirograph, spin art and a sketch case with over 70 pieces. Each one is sold by Walmart."
+        },
+        {
+          "title": "Imagination corner",
+          "ids": [
+            "2511670335",
+            "5378808176",
+            "1825621119",
+            "15335124937",
+            "18051159318"
+          ],
+          "reason": "For pretend play: a castle dollhouse, a Unicorn Academy doll, a fairy with her unicorn, a Rainbow High doll and a small unicorn plush to join them."
+        }
+      ],
+      "reserve": {
+        "singles": [
+          "3398536092",
+          "5987678467",
+          "17121957123",
+          "15362207176",
+          "112431964",
+          "5510970433",
+          "15390720616",
+          "388537009"
+        ],
+        "bundles": [
+          {
+            "title": "Craft table favorites",
+            "ids": [
+              "3574139985",
+              "24663648",
+              "5373842868",
+              "690665282",
+              "927630386"
+            ]
+          },
+          {
+            "title": "Make, wear and share",
+            "ids": [
+              "15357464313",
+              "15354571297",
+              "569343676",
+              "590663199",
+              "15641624757"
+            ]
+          }
+        ]
+      },
+      "trending": [
+        {
+          "id": "19299550518",
+          "bestseller": "unicorn academy"
+        },
+        {
+          "id": "19260473524",
+          "bestseller": "unicorn academy"
+        },
+        {
+          "id": "284028483",
+          "bestseller": "light up tracing pad"
+        },
+        {
+          "id": "18717005693",
+          "keyword": "paint by numbers"
+        },
+        {
+          "id": "18110518290",
+          "keyword": "unicorn toys"
+        },
+        {
+          "id": "20753560",
+          "keyword": "crochet kit"
+        },
+        {
+          "id": "18051159318",
+          "keyword": "unicorn toys"
+        }
+      ],
+      "searches": [
+        "unicorn toys",
+        "unicorn academy playset",
+        "rainbow craft kit for kids",
+        "crayola paint by number",
+        "dollhouse"
+      ],
+      "greeting": "Merry Christmas, {name}! I hope these bring you hours of colorful creating and make-believe adventures with your unicorns. I can't wait to see the amazing worlds you build this year.",
+      "open": "bundle",
+      "follow_up": {
+        "question": "Does she enjoy making things by hand or playing pretend with figures and dolls more?",
+        "options": [
+          "Making things by hand",
+          "Pretend play with dolls and figures",
+          "Both equally"
+        ]
+      },
+      "sources": [
+        {
+          "query": "magnetic tiles",
+          "min": 20,
+          "max": 80
+        },
+        {
+          "query": "unicorn academy",
+          "min": 15,
+          "max": 120
+        },
+        {
+          "query": "unicorn playset",
+          "min": 15,
+          "max": 120
+        },
+        {
+          "query": "lego friends",
+          "min": 20,
+          "max": 120
+        },
+        {
+          "query": "rainbow high doll",
+          "min": 15,
+          "max": 60
+        },
+        {
+          "query": "rainbow loom",
+          "min": 8,
+          "max": 40
+        },
+        {
+          "query": "crayola unicorn",
+          "min": 5,
+          "max": 50
+        },
+        {
+          "query": "diamond painting kit kids unicorn",
+          "min": 6,
+          "max": 30
+        },
+        {
+          "query": "kids art set case",
+          "min": 15,
+          "max": 60
+        },
+        {
+          "query": "spin art kit",
+          "min": 10,
+          "max": 50
+        },
+        {
+          "query": "dollhouse",
+          "min": 40,
+          "max": 160
+        },
+        {
+          "query": "kids art easel",
+          "min": 30,
+          "max": 120
+        },
+        {
+          "query": "cool maker",
+          "min": 15,
+          "max": 60
+        },
+        {
+          "query": "rainbow craft kit kids",
+          "min": 8,
+          "max": 50
+        },
+        {
+          "query": "unicorn craft kit",
+          "min": 8,
+          "max": 60
+        },
+        {
+          "query": "bracelet making kit",
+          "min": 8,
+          "max": 40
+        }
+      ]
+    },
+    "david": {
+      "top": {
+        "id": "599230549",
+        "interest": "Beauty & self-care/Skincare",
+        "reason": "You asked for one really nice gift, and she loves spa days at home: a Sharper Image shiatsu foot massager with rolling massage and air compression turns any evening into one. Sold by Walmart and inside your $150."
+      },
+      "alternatives": [
+        {
+          "id": "226417897",
+          "interest": "Beauty & self-care/Skincare",
+          "reason": "The bath side of a spa day: a heated foot bath with massage that keeps the water warm. Sold by Walmart, and it leaves room in your budget."
+        },
+        {
+          "id": "5817448280",
+          "interest": "Beauty & self-care/Skincare",
+          "reason": "For her skincare: five Mario Badescu facial mists in one set, a small luxury she can use every day. Sold by Walmart."
+        },
+        {
+          "id": "974731235",
+          "interest": "Beauty & self-care/Skincare",
+          "reason": "A night serum and cream made for mature skin, in one set. Sold by Walmart, with thousands of reviews."
+        },
+        {
+          "id": "1329652844",
+          "interest": "Beauty & self-care/Skincare",
+          "reason": "Something different for Mother's Day: a Wi-Fi picture frame the family can send photos to, for her to enjoy long after the spa day. Sold by Walmart."
+        }
+      ],
+      "bundles": [
+        {
+          "title": "Spa evening at home",
+          "ids": [
+            "18384353738",
+            "15149709971",
+            "16854022733"
+          ],
+          "reason": "Everything for a slow evening: a heated massaging foot bath, a soft knit throw to wrap up in and a spa-scented candle. All sold by Walmart."
+        },
+        {
+          "title": "Night skincare ritual",
+          "ids": [
+            "1525408318",
+            "133655044",
+            "624658706"
+          ],
+          "reason": "Olay's serum and night cream with a pair of mulberry silk pillowcases, so her skincare keeps working while she sleeps."
+        },
+        {
+          "title": "Bath and robe treat",
+          "ids": [
+            "20140962591",
+            "20084312895",
+            "710763918"
+          ],
+          "reason": "A twelve-piece bath and body set, nine bath bombs and a soft fleece robe for after: the bath gift sets she loves, made into a whole evening."
+        },
+        {
+          "title": "Relax and unwind",
+          "ids": [
+            "20183261478",
+            "10607154232",
+            "14953821818"
+          ],
+          "reason": "A heated neck and shoulder massager, an oil diffuser and a large scented candle for a quiet corner of her own."
+        },
+        {
+          "title": "Hydration trio",
+          "ids": [
+            "16425718807",
+            "19962819141",
+            "55039164"
+          ],
+          "reason": "Two gentle skincare kits and a set of lip balms: small things to add to her daily skincare routine."
+        }
+      ],
+      "reserve": {
+        "singles": [
+          "505146401",
+          "18884270158",
+          "2311649931",
+          "19184916780",
+          "10322186",
+          "437862906",
+          "19644766635",
+          "16610005747"
+        ],
+        "bundles": [
+          {
+            "title": "Foot bath and bubbles",
+            "ids": [
+              "20141815179",
+              "19936312994",
+              "2506980764"
+            ]
+          },
+          {
+            "title": "Serum, eye cream and a soak",
+            "ids": [
+              "14932209",
+              "21062554",
+              "17875972447"
+            ]
+          },
+          {
+            "title": "Scent and comfort",
+            "ids": [
+              "17339011366",
+              "17644224937",
+              "19203572441"
+            ]
+          },
+          {
+            "title": "Moisture pair",
+            "ids": [
+              "537690458",
+              "148112821"
+            ]
+          }
+        ]
+      },
+      "trending": [
+        {
+          "id": "1329652844",
+          "keyword": "digital photo frame"
+        },
+        {
+          "id": "15149709971",
+          "keyword": "cozy blanket"
+        }
+      ],
+      "searches": [
+        "spa gifts for mom",
+        "heated foot bath massager",
+        "skincare gift set",
+        "cozy blanket",
+        "digital photo frame"
+      ],
+      "greeting": "Happy Mother's Day, {name}! You take care of everyone, so this one is for your spa days at home: put your feet up and let it do the work. Thank you for everything. I love you.",
+      "open": "single",
+      "follow_up": {
+        "question": "Does she prefer scented or unscented products?",
+        "options": [
+          "Scented is fine",
+          "Unscented or fragrance-free",
+          "Not sure"
+        ]
+      },
+      "sources": [
+        {
+          "query": "sharper image massager",
+          "min": 50,
+          "max": 150
+        },
+        {
+          "query": "foot spa bath massager with heat",
+          "min": 35,
+          "max": 150
+        },
+        {
+          "query": "skincare gift set",
+          "min": 40,
+          "max": 150,
+          "sort": "relevance"
+        },
+        {
+          "query": "loreal paris revitalift set",
+          "min": 20,
+          "max": 100
+        },
+        {
+          "query": "luxury candle",
+          "min": 12,
+          "max": 60
+        },
+        {
+          "query": "olay regenerist gift set",
+          "min": 20,
+          "max": 150
+        },
+        {
+          "query": "silk pillowcase",
+          "min": 15,
+          "max": 60
+        },
+        {
+          "query": "skincare gift set",
+          "min": 15,
+          "max": 45
+        },
+        {
+          "query": "bath salts gift set",
+          "min": 8,
+          "max": 40
+        },
+        {
+          "query": "bath bombs gift set",
+          "min": 10,
+          "max": 40
+        },
+        {
+          "query": "plush bath robe women",
+          "min": 25,
+          "max": 90
+        },
+        {
+          "query": "neck shoulder massager heat",
+          "min": 35,
+          "max": 120
+        },
+        {
+          "query": "aromatherapy essential oil diffuser set",
+          "min": 20,
+          "max": 80
+        },
+        {
+          "query": "burts bees gift set",
+          "min": 10,
+          "max": 60
+        },
+        {
+          "query": "foot spa massager",
+          "min": 40,
+          "max": 150
+        },
+        {
+          "query": "heated throw blanket",
+          "min": 25,
+          "max": 90
+        },
+        {
+          "query": "cerave gift set",
+          "min": 15,
+          "max": 80
+        },
+        {
+          "query": "conair foot spa",
+          "min": 20,
+          "max": 90
+        },
+        {
+          "query": "body lotion gift set",
+          "min": 10,
+          "max": 40
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,8 @@
+# Copied into .deploy/ as .dockerignore by npm run stage. Nothing private is staged; this is a second guard.
+node_modules
+.env
+.env.*
+*.pem
+*.key
+data/concierge.sqlite*
+data/upload

@@ -1,0 +1,22 @@
+{
+  "name": "gift-concierge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Walmart Gift Concierge prototype: questionnaire, agent recommendations, preference cards",
+  "scripts": {
+    "start": "node server/index.mjs",
+    "test": "node --test test/",
+    "data": "node scripts/build-demo-data.mjs",
+    "stage": "node scripts/stage-deploy.mjs",
+    "static:record": "node scripts/record-static.mjs",
+    "static": "node scripts/build-static.mjs"
+  },
+  "engines": {
+    "node": ">=22.5"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0",
+    "express": "^5.3.0"
+  }
+}

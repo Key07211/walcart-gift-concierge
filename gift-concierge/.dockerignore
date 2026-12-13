@@ -1,0 +1,12 @@
+# For a build straight from the project folder (the staged .deploy/ folder has its own copy of deploy.dockerignore).
+node_modules
+.deploy
+.env
+.env.*
+*.pem
+*.key
+data/concierge.sqlite*
+data/upload
+data/team
+test
+scripts

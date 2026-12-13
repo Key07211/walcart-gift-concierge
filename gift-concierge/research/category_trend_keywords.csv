@@ -1,0 +1,12 @@
+story_id,keyword_id,search_term,main_interest,specific_interest,google_trend_score,google_direction,google_quality_status,observation_window,collected_on,source_file,selection_reason
+maya,gaming_mouse,gaming mouse,Gaming,Accessories|PC gaming,55.54,stable,valid,2026-11-01..2026-11-22,2026-12-05,../google-pinterest/Google_rank.csv,PC gaming accessory option
+maya,gaming_headset,gaming headset,Gaming|Technology,Accessories|Audio,60.87,rising,valid,2026-11-01..2026-11-22,2026-12-05,../google-pinterest/Google_rank.csv,Gaming and audio accessory option
+maya,gaming_controller,gaming controller,Gaming,Accessories|Console gaming,60.17,rising,valid,2026-11-01..2026-11-22,2026-12-05,../google-pinterest/Google_rank.csv,Console gaming accessory option
+maya,gaming_keyboard,gaming keyboard,Gaming,Accessories|PC gaming,56.23,rising,valid,2026-11-01..2026-11-22,2026-12-05,../google-pinterest/Google_rank.csv,PC gaming accessory option
+michael,unicorn_toys,unicorn toys,Toys & imaginative play,,73.48,rising,valid,2026-11-01..2026-11-22,2026-12-05,../google-pinterest/Google_rank.csv,Unicorn theme
+michael,unicorn_craft_kit,unicorn craft kit,Arts & crafts,DIY,,unknown,insufficient_data,2026-11-01..2026-11-22,2026-12-05,../google-pinterest/Google_rank.csv,Exact unicorn craft request; Google data insufficient
+michael,unicorn_plush,unicorn plush,Toys & imaginative play,Plushies,47.44,stable,valid,2026-11-01..2026-11-22,2026-12-05,../google-pinterest/Google_rank.csv,Unicorn theme and plush option
+michael,rainbow_toys,rainbow toys,Toys & imaginative play,,54.64,rising,valid,2026-11-01..2026-11-22,2026-12-05,../google-pinterest/Google_rank.csv,Rainbow theme
+michael,crochet_kit,crochet kit,Arts & crafts,,56.30,rising,valid,2026-11-01..2026-11-22,2026-12-05,../google-pinterest/Google_rank.csv,Arts and crafts option; check manufacturer age guidance
+michael,scrapbook_kit,scrapbook kit,Arts & crafts,DIY,52.31,stable,valid,2026-11-01..2026-11-22,2026-12-05,../google-pinterest/Google_rank.csv,Arts and crafts option; check manufacturer age guidance
+david,gold_necklace,gold necklace,Jewelry,Necklaces,56.13,rising,valid,2026-11-01..2026-11-22,2026-12-05,../google-pinterest/Google_rank.csv,Gold-toned necklace theme; verify product material and finish

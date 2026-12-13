@@ -1,0 +1,249 @@
+{
+    "name": "WalCART Gift Concierge",
+    "version": "1.0",
+    "questions": [
+        {
+            "id": "relationship",
+            "question": "Who are you shopping for?",
+            "type": "single_select",
+            "options": [
+                "Partner",
+                "Parent",
+                "Sibling",
+                "Child",
+                "Niece/nephew",
+                "Other relative",
+                "Friend",
+                "Colleague",
+                "Other"
+            ],
+            "required": true
+        },
+        {
+            "id": "recipient_name",
+            "question": "What is their name?",
+            "type": "text",
+            "required": false
+        },
+        {
+            "id": "age",
+            "question": "How old are they?",
+            "type": "integer",
+            "required": false,
+            "min": 0,
+            "allow_unknown": true
+        },
+        {
+            "id": "gender",
+            "question": "What is their gender, if relevant?",
+            "type": "single_select",
+            "options": [
+                "Male",
+                "Female",
+                "Non-binary",
+                "Self-describe",
+                "Prefer not to specify"
+            ],
+            "required": false
+        },
+        {
+            "id": "occasion",
+            "question": "What is the occasion?",
+            "type": "single_select",
+            "options": [
+                "Birthday",
+                "Anniversary",
+                "Christmas",
+                "Mother's Day",
+                "Father's Day",
+                "Valentine's Day",
+                "Graduation",
+                "Wedding",
+                "Thank you",
+                "Just because",
+                "Other"
+            ],
+            "required": true
+        },
+        {
+            "id": "interests",
+            "question": "What are they interested in?",
+            "type": "hierarchical_multi_select",
+            "options": {
+                "Gaming": [
+                    "Console gaming",
+                    "PC gaming",
+                    "Accessories"
+                ],
+                "Technology": [
+                    "Audio",
+                    "Gadgets",
+                    "Photography",
+                    "Smart devices"
+                ],
+                "Fashion & accessories": [
+                    "Streetwear",
+                    "Shoes",
+                    "Bags",
+                    "Watches"
+                ],
+                "Jewelry": [
+                    "Necklaces",
+                    "Bracelets",
+                    "Rings",
+                    "Earrings"
+                ],
+                "Beauty & self-care": [
+                    "Makeup",
+                    "Skincare",
+                    "Haircare",
+                    "Fragrances"
+                ],
+                "Sports & fitness": [
+                    "Gym",
+                    "Yoga",
+                    "Running",
+                    "Team sports"
+                ],
+                "Outdoors & adventure": [
+                    "Camping",
+                    "Hiking",
+                    "Fishing"
+                ],
+                "Arts & crafts": [
+                    "Painting",
+                    "Drawing",
+                    "DIY",
+                    "Sewing"
+                ],
+                "Cooking & baking": [
+                    "Bakeware",
+                    "Cake decorating",
+                    "Kitchen gadgets"
+                ],
+                "Food & drinks": [
+                    "Coffee",
+                    "Tea",
+                    "Chocolates",
+                    "Snacks"
+                ],
+                "Home & decor": [
+                    "Candles",
+                    "Bedding",
+                    "Room decor",
+                    "Organization"
+                ],
+                "Movies & entertainment": [
+                    "Movie nights",
+                    "Fandoms",
+                    "TV shows"
+                ],
+                "Books & stationery": [
+                    "Reading",
+                    "Journaling",
+                    "Planners"
+                ],
+                "Music": [
+                    "Instruments",
+                    "Vinyl",
+                    "Music accessories"
+                ],
+                "Toys & imaginative play": [
+                    "Dolls",
+                    "Plushies",
+                    "Character-themed toys"
+                ],
+                "Games & puzzles": [
+                    "Board games",
+                    "Puzzles",
+                    "Card games"
+                ],
+                "Collectibles": [
+                    "Figurines",
+                    "Trading cards",
+                    "Memorabilia"
+                ],
+                "Travel": [
+                    "Luggage",
+                    "Travel accessories"
+                ],
+                "Gardening": [
+                    "Plants",
+                    "Gardening tools"
+                ],
+                "Pets & animals": [
+                    "Pet accessories",
+                    "Animal-themed gifts"
+                ],
+                "Automotive": [
+                    "Car accessories",
+                    "Car care"
+                ],
+                "Other / Not sure": []
+            },
+            "allow_custom_input": true,
+            "required": false
+        },
+        {
+            "id": "preferences",
+            "question": "Tell us a little more about them.",
+            "type": "text",
+            "required": false
+        },
+        {
+            "id": "exclusions",
+            "question": "Is there anything we should avoid?",
+            "type": "text",
+            "required": false
+        },
+        {
+            "id": "budget",
+            "question": "What is your maximum budget?",
+            "type": "number",
+            "currency": "USD",
+            "exclusive_min": 0,
+            "required": true
+        },
+        {
+            "id": "gift_type",
+            "question": "What type of gift would you prefer?",
+            "type": "single_select",
+            "options": [
+                "Individual gift",
+                "Curated bundle",
+                "Either"
+            ],
+            "required": true
+        },
+        {
+            "id": "bundle_size",
+            "question": "How many items would you like in your bundle?",
+            "type": "single_select",
+            "options": [
+                3,
+                5,
+                7,
+                10
+            ],
+            "required": true,
+            "show_if": {
+                "gift_type": "Curated bundle"
+            }
+        },
+        {
+            "id": "delivery_zip",
+            "question": "Where should the gift be delivered?",
+            "type": "text",
+            "pattern": "^[0-9]{5}$",
+            "required": true
+        },
+        {
+            "id": "delivery_deadline",
+            "question": "When do you need the gift?",
+            "type": "date_or_flexible",
+            "min_date": "today",
+            "allow_flexible": true,
+            "required": true
+        }
+    ]
+}
