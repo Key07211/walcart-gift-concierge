@@ -4,6 +4,8 @@ A conversational AI gift assistant built on Walmart's live catalog. The shopper 
 
 **Second place** in the hackathon it was built for. Built in one week, December 5 to 11, 2026, by team WalCART.
 
+The Gift Concierge prototype in this repository was designed and built by **Yuanjin Li** (University of California, Berkeley), a member of the team.
+
 **[Open the static demo](https://Key07211.github.io/walcart-gift-concierge/)**: the three customer stories play in the browser from recorded data. No server, no keys, no sign-up.
 
 > Student prototype, not an official Walmart product. It is not affiliated with or endorsed by Walmart.
@@ -120,7 +122,8 @@ Without a Claude key the app still runs on scripted questions and rule-based pic
 
 ## Credits
 
-- **Team WalCART.** The questionnaire, the trend research, the gift ideas by age, the social samples and the three story scenarios are the team's work; the team's repository is [christinel012/WalCART](https://github.com/christinel012/WalCART). This repository is one member's copy of the Gift Concierge prototype, with this write-up and the static demo added.
+- **Yuanjin Li**, University of California, Berkeley: product design and the Gift Concierge prototype in this repository (the conversation, the agent and its checks, the cards, the calendar, the phone layout, deployment, and this static demo).
+- **Team WalCART.** The questionnaire, the trend research, the gift ideas by age, the social samples and the three story scenarios are the team's work; the team's repository is [christinel012/WalCART](https://github.com/christinel012/WalCART). This repository is Yuanjin Li's copy of the Gift Concierge prototype, with this write-up and the static demo added.
 - **Built with AI coding agents** (Claude Code): each step was specified, implemented by an agent, and reviewed with tests and browser screenshots before it was accepted.
 
 ## Licence and data
