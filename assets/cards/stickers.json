@@ -1,0 +1,11 @@
+{
+  "_note": "Sticker sets for the greeting card. {file} is a transparent 1080x1440 picture in this folder, laid over the whole card above its picture and border and under the words; {thumb} is the small picture for the picker. With a set on, the From line may be {fromWidth} of the card wide (it sits beside the bottom-right stickers). Added by scripts/add_art.py.",
+  "stickers": [
+    { "key": "animals", "label": "Animals", "file": "sticker-animals.webp", "thumb": "sticker-animals-thumb.webp", "fromWidth": 0.512 },
+    { "key": "flowers", "label": "Flowers", "file": "sticker-flowers.webp", "thumb": "sticker-flowers-thumb.webp", "fromWidth": 0.523 },
+    { "key": "hearts", "label": "Hearts", "file": "sticker-hearts.webp", "thumb": "sticker-hearts-thumb.webp", "fromWidth": 0.623 },
+    { "key": "party", "label": "Party", "file": "sticker-party.webp", "thumb": "sticker-party-thumb.webp", "fromWidth": 0.48 },
+    { "key": "sky", "label": "Sky", "file": "sticker-sky.webp", "thumb": "sticker-sky-thumb.webp", "fromWidth": 0.48 },
+    { "key": "sweets", "label": "Sweets", "file": "sticker-sweets.webp", "thumb": "sticker-sweets-thumb.webp", "fromWidth": 0.508 }
+  ]
+}

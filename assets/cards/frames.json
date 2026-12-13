@@ -1,0 +1,14 @@
+{
+  "_note": "Borders for the greeting card. 'drawn' borders are drawn by the app in the named style. 'image' borders are a transparent 1080x1440 picture at {file} in this folder, with {thumb} for the picker. An image border without 'opening' is thin and is laid over the card's picture, under the words. One with 'opening' [left, top, right, bottom] (fractions of the card) is a thick frame: the whole finished card is shown smaller inside that opening, on paper colour, with the frame on top. Image borders are added by scripts/add_art.py.",
+  "frames": [
+    { "key": "line", "label": "Fine line", "kind": "drawn", "style": "line" },
+    { "key": "double", "label": "Double line", "kind": "drawn", "style": "double" },
+    { "key": "gold", "label": "Gold", "kind": "drawn", "style": "gold" },
+    { "key": "corners", "label": "Corners", "kind": "drawn", "style": "corners" },
+    { "key": "garland", "label": "Flower garland", "kind": "image", "file": "frame-garland.webp", "opening": [0.063, 0.043, 0.941, 0.959], "thumb": "frame-garland-thumb.webp" },
+    { "key": "gilded", "label": "Gilded frame", "kind": "image", "file": "frame-gilded.webp", "opening": [0.123, 0.091, 0.878, 0.908], "thumb": "frame-gilded-thumb.webp" },
+    { "key": "oak", "label": "Oak frame", "kind": "image", "file": "frame-oak.webp", "opening": [0.08, 0.061, 0.917, 0.937], "thumb": "frame-oak-thumb.webp" },
+    { "key": "ribbon", "label": "Ribbon and bow", "kind": "image", "file": "frame-ribbon.webp", "opening": [0.052, 0.079, 0.89, 0.961], "thumb": "frame-ribbon-thumb.webp" },
+    { "key": "walnut", "label": "Walnut frame", "kind": "image", "file": "frame-walnut.webp", "opening": [0.1, 0.077, 0.897, 0.923], "thumb": "frame-walnut-thumb.webp" }
+  ]
+}
