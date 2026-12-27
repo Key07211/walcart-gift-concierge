@@ -50,7 +50,7 @@ The Gift Concierge prototype in this repository was designed and built by **Yuan
 
 ![How a product earns the Trending label](media/trending.png)
 
-A label, never a ranking signal, and never sent to the model. Each source says only what was measured: Google search growth for the team's 26 gift keywords (at least 10%, valid for four weeks), Walmart's own best-seller list for the same search, and small TikTok and Instagram samples that describe but never create a label.
+The label is never part of the ranking score and is not sent to the model; the agent sees the trend data only as a lead for what to search. Each source says only what was measured: Google search growth for the team's gift keywords (32 researched, 26 usable, 24 of them rising or in a rising category; valid for four weeks), Walmart's own best-seller list for the same search, and small TikTok and Instagram samples that describe but never create a label.
 
 ### Privacy
 
